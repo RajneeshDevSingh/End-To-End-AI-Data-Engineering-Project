@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets - never commit real credentials (the .env.example files are safe)
+.env
+.env.*
+!.env.example
+
+# Source data (too large for GitHub; the CSVs live in AWS S3)
+data/
+
+# Logs (dbt / Airflow logs can contain account details)
+logs/
+*.log
+
+# dbt build artifacts
+zomato_dbt/target/
+zomato_dbt/dbt_packages/
+
+# Local caches
+*.parquet
+.streamlit/secrets.toml

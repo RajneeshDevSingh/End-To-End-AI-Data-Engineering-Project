@@ -1,0 +1,14 @@
+zomato_dbt:
+  outputs:
+    dev:
+      type: snowflake
+      # Credentials come from environment variables - never hardcode them here.
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('SNOWFLAKE_USER') }}"
+      password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
+      role: DBT_ROLE
+      warehouse: ZOMATO_WH
+      database: ZOMATO
+      schema: STAGING
+      threads: 8
+  target: dev

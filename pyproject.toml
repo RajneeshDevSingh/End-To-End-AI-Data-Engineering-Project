@@ -1,0 +1,20 @@
+[project]
+name = "project1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rajneesh Dev Singh", email = "singhrajneeshdev@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dbt-core>=1.12.8",
+    "dbt-snowflake>=1.12.6",
+]
+
+[project.scripts]
+project1 = "project1:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
